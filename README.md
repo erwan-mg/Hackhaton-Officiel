@@ -5,6 +5,7 @@ Des agents **H Company** relèvent en direct les prix chez trois fournisseurs. M
 le devis et le planning, et montre la pièce finie en 3D, avec les meubles du client.
 
 Hackathon *Build The Future* (H Company × Vercel × Eugenia School), équipe 15. Novembre 2026.
+Dépôt d'origine de l'équipe : [KingElguera/Hackhaton-Officiel](https://github.com/KingElguera/Hackhaton-Officiel).
 
 | | |
 |---|---|
